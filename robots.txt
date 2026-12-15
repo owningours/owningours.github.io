@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://owningours.github.io/sitemap.xml
